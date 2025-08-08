@@ -101,19 +101,6 @@ Parâmetros Principais
 | `curve`               | Curva da animação                         | `Curve`                       | `Curves.easeOut`      |
 
 
-
-Contribuições
-Contribuições são bem-vindas! Abra issues ou pull requests no repositório.
-
-Licença
-MIT — consulte o arquivo LICENSE para detalhes.
-
-Contato
-Gildo Eugénio Nhamirre — gildoeugenio5@gmail.com
-
-
----
-
 # 2. Exemplo Completo
 
 Crie uma pasta chamada `example` no seu projeto, e dentro um arquivo `main.dart` com o código do exemplo acima.  
