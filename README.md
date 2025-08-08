@@ -3,7 +3,7 @@
 Barra de navegação inferior customizável para Flutter, inspirada no estilo do WhatsApp.  
 Permite personalizar cores, ícones, textos e animações para uma navegação fluida, simples e moderna.
 
-<img width="1080" height="2400" alt="Screenshot_1754645178" src="https://github.com/user-attachments/assets/f747e78e-bcf0-4878-9ac9-2f18015fc7e7" />
+<img width="390" height="844" alt="Screenshot_1754645178" src="https://github.com/user-attachments/assets/f747e78e-bcf0-4878-9ac9-2f18015fc7e7" />
 
 
 ## Funcionalidades
